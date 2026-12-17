@@ -1,0 +1,8 @@
+# Python 3.9 ~ 3.12 에서 설치한다 (3.12 권장). Python 3.13 이상에는 mediapipe 0.10.21 이 없어 설치되지 않는다.
+# 설치: pip install -r requirements.txt
+dynamikontrol==0.5.0
+dynamikontrol-toolkit==0.4.7
+mediapipe==0.10.21          # 0.10.30 이상에는 mp.solutions 가 없어 Camera() 에서 멈춘다
+opencv-python<4.9           # 검증한 버전. 4.9 이상은 detect_face 에 원본 frame 을 넘기면 오류가 난다
+opencv-contrib-python<4.9   # mediapipe 가 함께 설치하는 OpenCV 도 같은 버전으로 맞춘다
+numpy<2
